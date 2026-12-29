@@ -1,0 +1,861 @@
+{
+ "meta": {
+  "title": "EngWiki · 영어 발음 LLM-Wiki",
+  "subtitle": "YouTube · X 자료를 원문 URL과 함께 누적 정리하는 발음·연음·강세 학습 위키",
+  "updatedAt": "2026-12-29",
+  "version": "1.0.0"
+ },
+ "sources": [
+  {
+   "id": "src-mari-40-principles",
+   "type": "youtube",
+   "title": "성인 혼자서 영어가 한국어처럼 터지는 원리 40가지 모음",
+   "englishTitle": "40 Principles for Adults to Learn English as Naturally as Their Native Language on Their Own",
+   "author": "마리쌤의 마리되는영어",
+   "authorUrl": "https://www.youtube.com/@%EB%A7%88%EB%A6%AC%EB%90%98%EB%8A%94%EC%98%81%EC%96%B4",
+   "url": "https://youtu.be/ZUt9t3s_9GA",
+   "watchUrl": "https://www.youtube.com/watch?v=ZUt9t3s_9GA",
+   "thumbnailUrl": "https://i.ytimg.com/vi/ZUt9t3s_9GA/hqdefault.jpg",
+   "publishedAt": "2026-12-27",
+   "addedAt": "2026-12-29",
+   "ingestionStatus": "partial",
+   "ingestionNote": "원격 서버에서 YouTube 자동 자막 요청이 봇 확인으로 차단되어, oEmbed 메타데이터와 검색 발췌로 확인된 원문 2문장 및 영상에서 언급된 '만능 동사 put' 주방 예시 3가지를 우선 수록했습니다. 전체 자막을 채팅이나 앱에 붙여주시면 즉시 나머지 40가지 원리로 확장됩니다.",
+   "tags": [
+    "만능동사",
+    "put",
+    "주방영어",
+    "일상회화",
+    "영어어순"
+   ],
+   "summary": "주방·집안일에서 'put' 동사 하나를 만능으로 활용해 '젖은 그릇을 식기 건조대에 놓다', '그릇을 찬장에 보관하다', '가스레인지에 올려놓다', '쓰레기를 버리다', '피자 위에 치즈를 올리다' 같은 생활 표현을 영어 어순으로 바로 꺼내 쓰는 원리를 다룹니다.",
+   "coreTakeaways": [
+    "어려운 동사를 따로 외우지 말고, 'put + 대상 + 위치' 패턴으로 주방·일상 동작을 폭넓게 표현합니다.",
+    "한국어 어순이 아니라 '누가 → put → 무엇을 → 어디에' 순서로 덩어리를 이어 말합니다.",
+    "cupboard(p 묵음), dishes(음절 추가 -ɪz), put it on(이중 플랩 T) 등 실제 소리 변화까지 함께 익혀야 들리고 말할 수 있습니다."
+   ],
+   "expressionIds": [
+    "put-wet-dishes-in-the-dishrack",
+    "put-dishes-in-the-cupboard",
+    "put-it-on-the-stove",
+    "put-the-trash-in-the-trash-can",
+    "put-some-cheese-on-the-pizza",
+    "put-the-dishes-away"
+   ]
+  }
+ ],
+ "phonetics": [
+  {
+   "id": "stop-t-glottal",
+   "title": "무파열 / 스톱 T (Stop T)",
+   "shortLabel": "스톱 T",
+   "category": "자음 변화",
+   "symbol": "t̚",
+   "ipaExample": "/pʊt̚ ðə/, /wɛt̚ ˈdɪʃɪz/",
+   "summary": "단어 끝 /t/ 뒤에 자음이 이어질 때(특히 th, d, s 등), /t/를 '트'로 터뜨리지 않고 혀끝으로 입천장만 막았다가 바로 다음 자음으로 넘어가는 현상입니다.",
+   "koreanMistake": "'put the'를 '푸트 더', 'wet dishes'를 '웨트 디쉬즈'처럼 불필요한 '으' 모음을 넣어 끊어 읽으면 원어민 리듬이 깨집니다.",
+   "mouthTip": "혀끝을 윗잇몸 뒤에 살짝 붙여 공기를 잠깐 멈춘 뒤(성문/치조 폐쇄), 숨을 터뜨리지 않고 바로 다음 소리(ð, d, s)를 시작하세요.",
+   "contrastPair": "put the → 푸트 더(X)  vs  풋·떠(O)",
+   "youglishQuery": "put the",
+   "dictWord": "put"
+  },
+  {
+   "id": "flapping-t",
+   "title": "플랩 T / 탄설음 (Flap T)",
+   "shortLabel": "플랩 T",
+   "category": "연음·자음",
+   "symbol": "ɾ",
+   "ipaExample": "/ˈpʊɾɪɾɑn/",
+   "summary": "미국 영어에서 강세 모음 뒤의 /t/나 /d/가 약한 모음 사이에 끼면, 강하게 터지는 대신 한국어의 'ㄹ'에 가까운 아주 가벼운 탄설음 [ɾ]로 바뀝니다.",
+   "koreanMistake": "'put it on'을 '풋 잇 온'처럼 세 단어로 또박또박 끊어 읽으면 빠른 미국 회화에서 '푸리란'으로 들릴 때 알아듣지 못합니다.",
+   "mouthTip": "혀끝으로 윗잇몸을 '탁' 튕기듯 스치며 한 호흡으로 '푸-리-란'처럼 연결하세요. 힘을 빼는 것이 핵심입니다.",
+   "contrastPair": "put it on → 풋 잇 온(X)  vs  푸리란(O)",
+   "youglishQuery": "put it on",
+   "dictWord": "put"
+  },
+  {
+   "id": "linking-cv",
+   "title": "자음 + 모음 연음 (C–V Linking)",
+   "shortLabel": "연음 ‿",
+   "category": "연음",
+   "symbol": "‿",
+   "ipaExample": "/ˈtræʃ‿ɪn/, /ˈtʃiːz‿ɑn/",
+   "summary": "앞 단어가 자음으로 끝나고 뒷 단어가 모음으로 시작하면, 앞 단어의 끝 자음이 뒷 단어의 첫소리처럼 자연스럽게 붙어 발음됩니다.",
+   "koreanMistake": "한글처럼 '트래쉬 인', '치즈 온'으로 따로 끊으면 말이 느리고 딱딱해지며 원어민의 '트래쉰', '치잔'이 안 들립니다.",
+   "mouthTip": "철자의 경계를 지우고 '소리의 덩어리'로 재배치하세요: trash in → tra-shin, cheese on → chee-zon, dishes away → di-she-za-way.",
+   "contrastPair": "cheese on → 치즈 온(X)  vs  치잔(O)",
+   "youglishQuery": "cheese on",
+   "dictWord": "linking"
+  },
+  {
+   "id": "weak-forms-schwa",
+   "title": "기능어 약형 & 슈와 (Weak Forms /ə/)",
+   "shortLabel": "약형 /ə/",
+   "category": "강세·리듬",
+   "symbol": "ə",
+   "ipaExample": "the /ðə/, in /ɪn/, some /səm/",
+   "summary": "관사(the, a), 전치사 to, 약한 수량사(some) 같은 기능어는 문장 강세를 받지 않아 모음이 가장 힘 빠진 중모음 /ə/(슈와)로 줄고 매우 짧고 낮게 발음됩니다. in, on도 강세 없이 짧고 낮게 읽지만, 모음은 /ə/로 바뀌지 않습니다.",
+   "koreanMistake": "모든 단어를 같은 길이와 크기로 읽으면 핵심 정보어(put, wet, dishes, cupboard, stove)가 묻힙니다.",
+   "mouthTip": "내용어만 또렷하고 길게 강조하고, 기능어는 볼륨을 절반으로 줄여 빠르게 스쳐 지나가듯 발음하세요.",
+   "contrastPair": "some cheese → 썸 치즈(강강 X)  vs  섬 치즈(약강 O)",
+   "youglishQuery": "in the cupboard",
+   "dictWord": "schwa"
+  },
+  {
+   "id": "silent-letters-cupboard",
+   "title": "묵음 & 철자 불일치 (Silent Letters)",
+   "shortLabel": "묵음",
+   "category": "철자·발음",
+   "symbol": "∅",
+   "ipaExample": "cupboard /ˈkʌbɚd/ (p 묵음)",
+   "summary": "옛 합성어 흔적 때문에 스펠링과 실제 발음이 완전히 달라지는 단어들입니다. cupboard는 'cup + board'에서 왔지만 오늘날 p는 묵음이고 board는 /bɚd/(영 /bəd/)로 약화됩니다.",
+   "koreanMistake": "스펠링만 보고 '컵보드'라고 발음하면 원어민이 바로 이해하기 어렵습니다.",
+   "mouthTip": "'컵보드'가 아니라 1음절에 강세를 주고 짧게 '**커**버드'(미) / '**커**버드'(영, r 생략)로 기억하세요.",
+   "contrastPair": "cupboard → 컵보드(X)  vs  커버드(O)",
+   "youglishQuery": "cupboard",
+   "dictWord": "cupboard"
+  },
+  {
+   "id": "word-stress-compounds",
+   "title": "복합명사 강세 (Compound Stress)",
+   "shortLabel": "복합명사 강세",
+   "category": "강세·리듬",
+   "symbol": "ˈ●·",
+   "ipaExample": "ˈdishˌrack, ˈcupboard(뒤 강세 없음), ˈtrash ˌcan",
+   "summary": "명사+명사가 합쳐진 복합명사는 대부분 첫 번째 명사에 주강세(ˈ)가, 두 번째 명사에 약한 부강세(ˌ)가 옵니다.",
+   "koreanMistake": "'디쉬 랙!', '트래쉬 캔!'처럼 뒤 단어까지 같거나 더 세게 올리면 어색하게 들립니다.",
+   "mouthTip": "앞 단어는 높고 길게, 뒤 단어는 낮고 편하게 떨어뜨리세요: **DISH**rack ↘, **TRASH** can ↘.",
+   "contrastPair": "trash can → 트래쉬 **캔**(X)  vs  **트래**쉬 캔(O)",
+   "youglishQuery": "trash can",
+   "dictWord": "dish-rack"
+  },
+  {
+   "id": "voicing-plural-s",
+   "title": "복수형 -es 음절 추가 (/ɪz/)",
+   "shortLabel": "복수 -es /ɪz/",
+   "category": "어미 변화",
+   "symbol": "/ɪz/",
+   "ipaExample": "dish /dɪʃ/ → dishes /ˈdɪʃɪz/",
+   "summary": "sh(/ʃ/), ch(/tʃ/), s(/s/), z(/z/) 같은 치찰음으로 끝나는 단어에 -es가 붙으면 한 음절 /ɪz/가 추가되며 끝소리는 무성 '스'가 아니라 유성 '즈'(/z/)로 진동합니다.",
+   "koreanMistake": "'디쉬스'처럼 무성음 '스'로 끝내거나 음절을 흐리게 읽는 경우가 많습니다.",
+   "mouthTip": "목에 손을 대고 끝의 '즈'에서 살짝 진동이 느껴지도록 발음하되, 강세는 반드시 첫 음절 **디**에 두세요.",
+   "contrastPair": "dishes → 디쉬스(X)  vs  **디**쉬즈(O)",
+   "youglishQuery": "dishes",
+   "dictWord": "dish"
+  },
+  {
+   "id": "tense-consonant-sp-st",
+   "title": "s 뒤 파열음 비기음화 (st / sp / sk)",
+   "shortLabel": "st→스ㄸ",
+   "category": "자음 변화",
+   "symbol": "st=",
+   "ipaExample": "stove /stoʊv/ ≈ [st˭oʊv]",
+   "summary": "/s/ 바로 뒤에 오는 /t, p, k/는 거센 숨이 빠지지 않아 한국어 'ㅌ, ㅍ, ㅋ'보다 된소리 'ㄸ, ㅃ, ㄲ'에 가깝게 들립니다.",
+   "koreanMistake": "'stove'를 바람을 크게 내뿜어 '스-토-브'로 발음하면 어색합니다.",
+   "mouthTip": "s를 가볍게 흐른 뒤 입술·혀에 숨을 모았다가 터뜨리지 않고 부드럽게 '스또우브'처럼 연결하세요.",
+   "contrastPair": "stove → 스**토**브(X)  vs  스**또**우브(O)",
+   "youglishQuery": "on the stove",
+   "dictWord": "stove"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "put-wet-dishes-in-the-dishrack",
+   "sourceId": "src-mari-40-principles",
+   "verification": "snippet",
+   "category": "주방 · 설거지",
+   "english": "I put the wet dishes in the dishrack.",
+   "displayAnnotated": "I **PUT**‿the **WET**‿**DISH**es in‿the **DISH**rack.",
+   "meaning": "나는 젖은(설거지한) 그릇을 식기 건조대에 놓았다.",
+   "nuance": "원문 영상에서 소개된 첫 번째 주방 `put` 문장. 과거형도 철자와 발음이 현재형과 동일하게 `put /pʊt/`이며, 맥락상 '설거지 후 건조대에 올려두었다'는 뜻입니다.",
+   "corePattern": "I put + [무엇을: the wet dishes] + [어디에: in the dishrack]",
+   "ipaUs": "/aɪ ˈpʊt ðə ˈwɛt ˈdɪʃɪz ɪn ðə ˈdɪʃˌræk/",
+   "ipaUk": "/aɪ ˈpʊt ðə ˈwet ˈdɪʃɪz ɪn ðə ˈdɪʃˌræk/",
+   "koreanSlow": "아이 풋 더 웻 디시즈 인 더 디쉬랙",
+   "koreanNatural": "아이 **풋**·떠 **웻**· **디**쉬즈 인·더 **디**쉬ˌ랙",
+   "headword": "dish-rack",
+   "youglishPhrase": "wet dishes",
+   "youglishAlt": "in the dish rack",
+   "dictUrlWord": "dish-rack",
+   "phoneticRules": [
+    "stop-t-glottal",
+    "weak-forms-schwa",
+    "voicing-plural-s",
+    "word-stress-compounds"
+   ],
+   "relatedExpressions": [
+    "put-dishes-in-the-cupboard",
+    "put-the-dishes-away"
+   ],
+   "words": [
+    {
+     "text": "I",
+     "ipa": "/aɪ/",
+     "ko": "아이",
+     "stress": false,
+     "weak": true,
+     "note": "짧게 가볍게 시작"
+    },
+    {
+     "text": "put",
+     "ipa": "/pʊt̚/",
+     "ko": "풋·",
+     "stress": true,
+     "weak": false,
+     "note": "t 무파열(스톱 T), 현재·과거 동일"
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "ko": "떠/더",
+     "stress": false,
+     "weak": true,
+     "note": "약형 슈와 /ə/"
+    },
+    {
+     "text": "wet",
+     "ipa": "/wɛt̚/",
+     "ko": "웻·",
+     "stress": true,
+     "weak": false,
+     "note": "d 앞 스톱 T"
+    },
+    {
+     "text": "dishes",
+     "ipa": "/ˈdɪʃ.ɪz/",
+     "ko": "디쉬즈",
+     "stress": true,
+     "weak": false,
+     "note": "1음절 강세 + 유성 /ɪz/"
+    },
+    {
+     "text": "in",
+     "ipa": "/ɪn/",
+     "ko": "인",
+     "stress": false,
+     "weak": true,
+     "note": "전치사, 강세 없이 짧게"
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "ko": "더",
+     "stress": false,
+     "weak": true,
+     "note": "in the 빠르게 '인·더'"
+    },
+    {
+     "text": "dishrack",
+     "ipa": "/ˈdɪʃˌræk/",
+     "ko": "디쉬ˌ랙",
+     "stress": true,
+     "weak": false,
+     "note": "복합명사 앞 강세"
+    }
+   ],
+   "connected": [
+    {
+     "span": "put the",
+     "ruleId": "stop-t-glottal",
+     "ipa": "/ˈpʊt̚ ðə/",
+     "ko": "풋·떠",
+     "tip": "t를 '푸트'로 터뜨리지 않고 막았다가 바로 th로 이동"
+    },
+    {
+     "span": "wet dishes",
+     "ruleId": "stop-t-glottal",
+     "ipa": "/ˈwɛt̚ ˈdɪʃɪz/",
+     "ko": "웻· 디쉬즈",
+     "tip": "t와 d가 같은 위치(치조음)이므로 한 번만 막았다가 d로 전환"
+    },
+    {
+     "span": "dishes",
+     "ruleId": "voicing-plural-s",
+     "ipa": "/ˈdɪʃɪz/",
+     "ko": "디쉬즈",
+     "tip": "-es를 /ɪz/ 유성음으로 1음절 추가"
+    },
+    {
+     "span": "dishrack",
+     "ruleId": "word-stress-compounds",
+     "ipa": "/ˈdɪʃˌræk/",
+     "ko": "디쉬ˌ랙",
+     "tip": "첫 명사 DISH에 강세를 두고 rack은 낮게 떨어뜨림"
+    }
+   ],
+   "tags": [
+    "put",
+    "주방",
+    "설거지",
+    "스톱T",
+    "복합명사"
+   ]
+  },
+  {
+   "id": "put-dishes-in-the-cupboard",
+   "sourceId": "src-mari-40-principles",
+   "verification": "snippet",
+   "category": "주방 · 정리",
+   "english": "I put dishes in the cupboard.",
+   "displayAnnotated": "I **PUT** **DISH**es in‿the **CUP**board.",
+   "meaning": "나는 그릇들을 찬장에 보관했다(넣어두었다).",
+   "nuance": "원문 영상의 두 번째 문장. '보관하다(store)'라는 어려운 동사 대신 일상에서는 `put` 하나로 충분합니다. 특히 `cupboard`의 `p` 묵음이 한국인 학습자의 대표 함정입니다!",
+   "corePattern": "I put + [dishes] + [in the cupboard]",
+   "ipaUs": "/aɪ ˈpʊt ˈdɪʃɪz ɪn ðə ˈkʌbɚd/",
+   "ipaUk": "/aɪ ˈpʊt ˈdɪʃɪz ɪn ðə ˈkʌbəd/",
+   "koreanSlow": "아이 풋 디시즈 인 더 커버드",
+   "koreanNatural": "아이 **풋** **디**쉬즈 인·더 **커**버드",
+   "headword": "cupboard",
+   "youglishPhrase": "in the cupboard",
+   "youglishAlt": "cupboard",
+   "dictUrlWord": "cupboard",
+   "phoneticRules": [
+    "silent-letters-cupboard",
+    "voicing-plural-s",
+    "weak-forms-schwa",
+    "word-stress-compounds",
+    "stop-t-glottal"
+   ],
+   "relatedExpressions": [
+    "put-wet-dishes-in-the-dishrack",
+    "put-the-dishes-away"
+   ],
+   "words": [
+    {
+     "text": "I",
+     "ipa": "/aɪ/",
+     "ko": "아이",
+     "stress": false,
+     "weak": true,
+     "note": "가볍게 시작"
+    },
+    {
+     "text": "put",
+     "ipa": "/pʊt̚/",
+     "ko": "풋·",
+     "stress": true,
+     "weak": false,
+     "note": "d 앞 스톱 T"
+    },
+    {
+     "text": "dishes",
+     "ipa": "/ˈdɪʃ.ɪz/",
+     "ko": "디쉬즈",
+     "stress": true,
+     "weak": false,
+     "note": "1음절 강세, 끝소리 z 진동"
+    },
+    {
+     "text": "in",
+     "ipa": "/ɪn/",
+     "ko": "인",
+     "stress": false,
+     "weak": true,
+     "note": "강세 없이 짧게"
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "ko": "더",
+     "stress": false,
+     "weak": true,
+     "note": "슈와 /ə/"
+    },
+    {
+     "text": "cupboard",
+     "ipa": "/ˈkʌb.ɚd/",
+     "ko": "커버드",
+     "stress": true,
+     "weak": false,
+     "note": "p 완전 묵음! '컵보드' X"
+    }
+   ],
+   "connected": [
+    {
+     "span": "put dishes",
+     "ruleId": "stop-t-glottal",
+     "ipa": "/ˈpʊt̚ ˈdɪʃɪz/",
+     "ko": "풋· 디쉬즈",
+     "tip": "t를 터뜨리지 않고 d로 바로 넘어감"
+    },
+    {
+     "span": "in the",
+     "ruleId": "weak-forms-schwa",
+     "ipa": "/ɪn ðə/",
+     "ko": "인·더",
+     "tip": "전치사와 관사가 묶여 짧고 낮게 스쳐 지나감"
+    },
+    {
+     "span": "cupboard",
+     "ruleId": "silent-letters-cupboard",
+     "ipa": "/ˈkʌbɚd/",
+     "ko": "커버드",
+     "tip": "p 묵음 + oa→/ɚ/ 약화로 2음절 '커버드'"
+    }
+   ],
+   "tags": [
+    "put",
+    "주방",
+    "묵음",
+    "cupboard",
+    "필수발음"
+   ]
+  },
+  {
+   "id": "put-it-on-the-stove",
+   "sourceId": "src-mari-40-principles",
+   "verification": "extension",
+   "category": "주방 · 요리",
+   "english": "I put it on the stove.",
+   "displayAnnotated": "I **PUT**‿it‿on the **STOVE**.",
+   "meaning": "나는 그것을 가스레인지에 올려놓았다.",
+   "nuance": "영상 발췌문에서 언급된 '만능 동사 put — 가스레인지에 올려놓다'를 대표 문장으로 확장했습니다. 목적어가 대명사 `it`이면 `put it on`이 한 단어처럼 **`푸리란`**으로 축약·연음됩니다.",
+   "corePattern": "I put it on + [표면: the stove]",
+   "ipaUs": "/aɪ ˈpʊɾɪɾɑn ðə ˈstoʊv/",
+   "ipaUk": "/aɪ ˈpʊt ɪt ɒn ðə ˈstəʊv/",
+   "koreanSlow": "아이 풋 잇 온 더 스토우브",
+   "koreanNatural": "아이 **푸**리란 더 **스또**우브",
+   "headword": "stove",
+   "youglishPhrase": "put it on the stove",
+   "youglishAlt": "on the stove",
+   "dictUrlWord": "stove",
+   "phoneticRules": [
+    "flapping-t",
+    "linking-cv",
+    "weak-forms-schwa",
+    "tense-consonant-sp-st"
+   ],
+   "relatedExpressions": [
+    "put-some-cheese-on-the-pizza",
+    "put-the-trash-in-the-trash-can"
+   ],
+   "words": [
+    {
+     "text": "I",
+     "ipa": "/aɪ/",
+     "ko": "아이",
+     "stress": false,
+     "weak": true,
+     "note": "짧게"
+    },
+    {
+     "text": "put",
+     "ipa": "/pʊɾ/",
+     "ko": "푸ㄹ",
+     "stress": true,
+     "weak": false,
+     "note": "it의 모음 앞 → 플랩 T"
+    },
+    {
+     "text": "it",
+     "ipa": "/ɪɾ/",
+     "ko": "이ㄹ",
+     "stress": false,
+     "weak": true,
+     "note": "on의 모음 앞 → 플랩 T"
+    },
+    {
+     "text": "on",
+     "ipa": "/ɑn/",
+     "ko": "안/온",
+     "stress": false,
+     "weak": true,
+     "note": "미국 영어는 열린 '아/어'에 가까움"
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "ko": "더",
+     "stress": false,
+     "weak": true,
+     "note": "슈와 /ə/"
+    },
+    {
+     "text": "stove",
+     "ipa": "/stoʊv/",
+     "ko": "스또우브",
+     "stress": true,
+     "weak": false,
+     "note": "st 비기음화 + 이중모음 /oʊ/"
+    }
+   ],
+   "connected": [
+    {
+     "span": "put it on",
+     "ruleId": "flapping-t",
+     "ipa": "/ˈpʊɾɪɾɑn/",
+     "ko": "푸리란",
+     "tip": "모음 사이의 t가 두 번 모두 가벼운 ㄹ 소리로 연음됨"
+    },
+    {
+     "span": "put it on",
+     "ruleId": "linking-cv",
+     "ipa": "/pʊt‿ɪt‿ɑn/",
+     "ko": "푸-리-란",
+     "tip": "세 단어를 한 호흡의 3음절 덩어리로 묶어 말하기"
+    },
+    {
+     "span": "stove",
+     "ruleId": "tense-consonant-sp-st",
+     "ipa": "/stoʊv/",
+     "ko": "스또우브",
+     "tip": "s 뒤 t는 바람을 빼지 않고 된소리 'ㄸ'처럼"
+    }
+   ],
+   "tags": [
+    "put",
+    "주방",
+    "플랩T",
+    "연음",
+    "이중연음"
+   ]
+  },
+  {
+   "id": "put-the-trash-in-the-trash-can",
+   "sourceId": "src-mari-40-principles",
+   "verification": "extension",
+   "category": "집안일 · 청소",
+   "english": "I put the trash in the trash can.",
+   "displayAnnotated": "I **PUT**‿the **TRASH**‿in‿the **TRASH** can.",
+   "meaning": "나는 쓰레기통에 쓰레기를 버렸다(넣었다).",
+   "nuance": "영상 발췌문의 '쓰레기통에 쓰레기를 버리다' 예시 확장. `throw away` 대신 일상에서 손으로 툭 넣는 느낌이면 `put ... in the trash can`을 아주 자주 씁니다. 영국 영어는 `rubbish / bin`.",
+   "corePattern": "I put + [the trash] + [in the trash can]",
+   "ipaUs": "/aɪ ˈpʊt ðə ˈtræʃ ɪn ðə ˈtræʃ ˌkæn/",
+   "ipaUk": "/aɪ ˈpʊt ðə ˈtræʃ ɪn ðə ˈtræʃ ˌkæn/",
+   "koreanSlow": "아이 풋 더 트래쉬 인 더 트래쉬 캔",
+   "koreanNatural": "아이 **풋**·떠 **트래**쉰·더 **트래**쉬ˌ캔",
+   "headword": "trash-can",
+   "youglishPhrase": "in the trash can",
+   "youglishAlt": "trash in the",
+   "dictUrlWord": "trash-can",
+   "phoneticRules": [
+    "stop-t-glottal",
+    "linking-cv",
+    "weak-forms-schwa",
+    "word-stress-compounds"
+   ],
+   "relatedExpressions": [
+    "put-dishes-in-the-cupboard",
+    "put-the-dishes-away"
+   ],
+   "words": [
+    {
+     "text": "I",
+     "ipa": "/aɪ/",
+     "ko": "아이",
+     "stress": false,
+     "weak": true,
+     "note": "가볍게"
+    },
+    {
+     "text": "put",
+     "ipa": "/pʊt̚/",
+     "ko": "풋·",
+     "stress": true,
+     "weak": false,
+     "note": "the 앞 스톱 T"
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "ko": "떠/더",
+     "stress": false,
+     "weak": true,
+     "note": "약형"
+    },
+    {
+     "text": "trash",
+     "ipa": "/træʃ/",
+     "ko": "트래쉬",
+     "stress": true,
+     "weak": false,
+     "note": "1음절, 모음 /æ/ 크게 벌리기"
+    },
+    {
+     "text": "in",
+     "ipa": "/ɪn/",
+     "ko": "인",
+     "stress": false,
+     "weak": true,
+     "note": "trash와 연음 → 트래쉰"
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "ko": "더",
+     "stress": false,
+     "weak": true,
+     "note": "약형"
+    },
+    {
+     "text": "trash can",
+     "ipa": "/ˈtræʃ ˌkæn/",
+     "ko": "트래쉬ˌ캔",
+     "stress": true,
+     "weak": false,
+     "note": "복합명사 앞 단어 강세"
+    }
+   ],
+   "connected": [
+    {
+     "span": "put the",
+     "ruleId": "stop-t-glottal",
+     "ipa": "/ˈpʊt̚ ðə/",
+     "ko": "풋·떠",
+     "tip": "끝 t를 터뜨리지 않고 막은 채 th로 전환"
+    },
+    {
+     "span": "trash in",
+     "ruleId": "linking-cv",
+     "ipa": "/ˈtræʃ‿ɪn/",
+     "ko": "트래쉰",
+     "tip": "sh(/ʃ/)와 in(/ɪn/)이 바로 이어져 한 덩어리로"
+    },
+    {
+     "span": "trash can",
+     "ruleId": "word-stress-compounds",
+     "ipa": "/ˈtræʃ ˌkæn/",
+     "ko": "트래쉬ˌ캔",
+     "tip": "TRASH가 크고 길며 can은 낮고 편하게"
+    }
+   ],
+   "tags": [
+    "put",
+    "청소",
+    "연음",
+    "복합명사",
+    "미국영어"
+   ]
+  },
+  {
+   "id": "put-some-cheese-on-the-pizza",
+   "sourceId": "src-mari-40-principles",
+   "verification": "extension",
+   "category": "주방 · 요리",
+   "english": "I put some cheese on the pizza.",
+   "displayAnnotated": "I **PUT** some **CHEESE**‿on the **PIZ**za.",
+   "meaning": "나는 피자 위에 치즈를 좀 올려놓았다.",
+   "nuance": "영상 발췌문의 '피자 위에 치즈를 올려놓다' 예시 확장. `cheese`는 끝이 /z/로 끝나서 `on`과 이어지면 **`치잔`**으로 매끄럽게 연음됩니다. `pizza`는 `zz`가 **`/ts/`** 소리임을 꼭 체크하세요!",
+   "corePattern": "I put + [some cheese] + [on the pizza]",
+   "ipaUs": "/aɪ ˈpʊt səm ˈtʃiːz ɑn ðə ˈpiːtsə/",
+   "ipaUk": "/aɪ ˈpʊt səm ˈtʃiːz ɒn ðə ˈpiːtsə/",
+   "koreanSlow": "아이 풋 썸 치즈 온 더 피차",
+   "koreanNatural": "아이 **풋**· 섬 **치**잔 더 **피**처",
+   "headword": "pizza",
+   "youglishPhrase": "cheese on the pizza",
+   "youglishAlt": "put some cheese",
+   "dictUrlWord": "pizza",
+   "phoneticRules": [
+    "stop-t-glottal",
+    "weak-forms-schwa",
+    "linking-cv"
+   ],
+   "relatedExpressions": [
+    "put-it-on-the-stove",
+    "put-wet-dishes-in-the-dishrack"
+   ],
+   "words": [
+    {
+     "text": "I",
+     "ipa": "/aɪ/",
+     "ko": "아이",
+     "stress": false,
+     "weak": true,
+     "note": "가볍게"
+    },
+    {
+     "text": "put",
+     "ipa": "/pʊt̚/",
+     "ko": "풋·",
+     "stress": true,
+     "weak": false,
+     "note": "s 앞 스톱 T"
+    },
+    {
+     "text": "some",
+     "ipa": "/səm/",
+     "ko": "섬",
+     "stress": false,
+     "weak": true,
+     "note": "슈와 약형 /səm/, 짧고 약하게"
+    },
+    {
+     "text": "cheese",
+     "ipa": "/tʃiːz/",
+     "ko": "치이즈",
+     "stress": true,
+     "weak": false,
+     "note": "장모음 /iː/ + 유성 z"
+    },
+    {
+     "text": "on",
+     "ipa": "/ɑn/",
+     "ko": "안/온",
+     "stress": false,
+     "weak": true,
+     "note": "cheese와 연음 → 치잔"
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "ko": "더",
+     "stress": false,
+     "weak": true,
+     "note": "약형"
+    },
+    {
+     "text": "pizza",
+     "ipa": "/ˈpiːtsə/",
+     "ko": "피처(피차)",
+     "stress": true,
+     "weak": false,
+     "note": "zz는 /ts/ 소리, 끝은 슈와 /ə/"
+    }
+   ],
+   "connected": [
+    {
+     "span": "put some",
+     "ruleId": "stop-t-glottal",
+     "ipa": "/ˈpʊt̚ səm/",
+     "ko": "풋·섬",
+     "tip": "put의 t를 무파열로 멈춘 뒤 바로 s 마찰음 시작"
+    },
+    {
+     "span": "some",
+     "ruleId": "weak-forms-schwa",
+     "ipa": "/səm/",
+     "ko": "섬",
+     "tip": "'썸'이라고 힘주지 말고 힘 뺀 '섬'으로"
+    },
+    {
+     "span": "cheese on",
+     "ruleId": "linking-cv",
+     "ipa": "/ˈtʃiːz‿ɑn/",
+     "ko": "치잔",
+     "tip": "끝소리 z가 모음 on과 합쳐져 '치-잔'으로 연결"
+    }
+   ],
+   "tags": [
+    "put",
+    "요리",
+    "연음",
+    "약형",
+    "pizza발음"
+   ]
+  },
+  {
+   "id": "put-the-dishes-away",
+   "sourceId": "src-mari-40-principles",
+   "verification": "extension",
+   "category": "주방 · 정리 (연관 구동사)",
+   "english": "I put the dishes away.",
+   "displayAnnotated": "I **PUT**‿the **DISH**es‿a**WAY**.",
+   "meaning": "나는 (마른) 그릇들을 제자리에 치워 정리했다.",
+   "nuance": "`put dishes in the cupboard`를 한층 더 원어민답게 줄인 연관 구동사 `put ~ away`! 특정 장소(cupboard)를 말하지 않아도 '제자리에 치우다/정리하다'는 뉘앙스가 딱 살아납니다.",
+   "corePattern": "I put + [the dishes] + away",
+   "ipaUs": "/aɪ ˈpʊt ðə ˈdɪʃɪz əˈweɪ/",
+   "ipaUk": "/aɪ ˈpʊt ðə ˈdɪʃɪz əˈweɪ/",
+   "koreanSlow": "아이 풋 더 디시즈 어웨이",
+   "koreanNatural": "아이 **풋**·떠 **디**쉬저**웨**이",
+   "headword": "put-away",
+   "youglishPhrase": "put the dishes away",
+   "youglishAlt": "dishes away",
+   "dictUrlWord": "put-away",
+   "phoneticRules": [
+    "stop-t-glottal",
+    "voicing-plural-s",
+    "linking-cv",
+    "weak-forms-schwa"
+   ],
+   "relatedExpressions": [
+    "put-dishes-in-the-cupboard",
+    "put-wet-dishes-in-the-dishrack"
+   ],
+   "words": [
+    {
+     "text": "I",
+     "ipa": "/aɪ/",
+     "ko": "아이",
+     "stress": false,
+     "weak": true,
+     "note": "가볍게"
+    },
+    {
+     "text": "put",
+     "ipa": "/pʊt̚/",
+     "ko": "풋·",
+     "stress": true,
+     "weak": false,
+     "note": "the 앞 스톱 T"
+    },
+    {
+     "text": "the",
+     "ipa": "/ðə/",
+     "ko": "떠/더",
+     "stress": false,
+     "weak": true,
+     "note": "약형"
+    },
+    {
+     "text": "dishes",
+     "ipa": "/ˈdɪʃɪz/",
+     "ko": "디쉬즈",
+     "stress": true,
+     "weak": false,
+     "note": "끝 /z/가 away의 /ə/와 연음"
+    },
+    {
+     "text": "away",
+     "ipa": "/əˈweɪ/",
+     "ko": "어웨이",
+     "stress": true,
+     "weak": false,
+     "note": "2음절 WAY에 강세"
+    }
+   ],
+   "connected": [
+    {
+     "span": "put the",
+     "ruleId": "stop-t-glottal",
+     "ipa": "/ˈpʊt̚ ðə/",
+     "ko": "풋·떠",
+     "tip": "무파열 t → 바로 th"
+    },
+    {
+     "span": "dishes away",
+     "ruleId": "linking-cv",
+     "ipa": "/ˈdɪʃɪz‿əˈweɪ/",
+     "ko": "디쉬저웨이",
+     "tip": "dishes의 끝 /z/ + away의 첫 /ə/ → '저'"
+    },
+    {
+     "span": "dishes",
+     "ruleId": "voicing-plural-s",
+     "ipa": "/ˈdɪʃɪz/",
+     "ko": "디쉬즈",
+     "tip": "유성음 z가 다음 모음과 쉽게 이어짐"
+    }
+   ],
+   "tags": [
+    "put",
+    "구동사",
+    "put-away",
+    "연음",
+    "정리"
+   ]
+  }
+ ],
+ "logs": [
+  {
+   "date": "2026-12-29",
+   "action": "INIT",
+   "title": "LLM-Wiki 스키마 및 초기 발음 규칙 8개 생성",
+   "detail": "SCHEMA.md, wiki/phonetics/*.md (스톱 T, 플랩 T, 자음+모음 연음, 약형/슈와, 묵음, 복합명사 강세, 복수형 -es, st 비기음화) 초기화"
+  },
+  {
+   "date": "2026-12-29",
+   "action": "INGEST",
+   "title": "YouTube: 성인 혼자서 영어가 한국어처럼 터지는 원리 40가지 모음",
+   "detail": "원문 URL(https://youtu.be/ZUt9t3s_9GA) 등록. 발췌 원문 2문장(dishrack, cupboard) + 언급된 put 주방 확장 3문장 + 연관 구동사 put away 1문장 총 6개 표현 연결 완료"
+  }
+ ]
+}
