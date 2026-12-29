@@ -4,7 +4,7 @@
 실행하는 서버 없는 정적 앱이며, 홈 화면에 추가하면 앱처럼 전체 화면으로 열리고 한 번 연 뒤에는
 인터넷 없이도 열립니다.
 
-**실행 (배포 예정 주소, 아직 배포 전):** https://soonhakahn.github.io/engwiki/
+**실행:** https://soonhakahn.github.io/engwiki/
 
 ## 기능
 - 학습 카드 6문장: 강세·연음 표시, 한글 발음, US/UK IPA, 뜻·한글 발음 가리기, 검색, 완료·북마크.
